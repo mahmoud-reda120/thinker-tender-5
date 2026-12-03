@@ -1,0 +1,32 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "hub.html"
+        ],
+        "createdAt": "2026-12-03T00:07:50.571Z",
+        "reason": "Agent: static scan cross-pairs light theme, dark theme, and the white envelope. Rendered pairs pass AA except the red wordmark on the black header, which is large logo type above the 3:1 large-text bar."
+      },
+      {
+        "rule": "overused-font",
+        "value": "montserrat",
+        "createdAt": "2026-12-03T00:09:49.821Z",
+        "reason": "Agent: body face is Cairo. Montserrat is only the existing THINKER wordmark, already on the page the user was using."
+      },
+      {
+        "rule": "nested-cards",
+        "value": "*",
+        "files": [
+          "hub.html"
+        ],
+        "createdAt": "2026-12-03T00:09:49.827Z",
+        "reason": "Agent: bordered checklist chips sit inside a section panel. They are controls, not stacked cards. Layout was already in the page the user had open."
+      }
+    ]
+  }
+}
