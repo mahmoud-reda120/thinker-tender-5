@@ -289,8 +289,18 @@ code{font-family:ui-monospace,monospace;background:var(--line);padding:0 6px;bor
 .ltr-page .gantt td.on{background:#E5262A}
 .ltr-page .gantt td.on.b{background:#111}
 .ltr-page .gantt td.d{font-size:2.8mm;color:#6b6b6b}
-.ltr-page .notes{margin-top:4mm;font-size:3.5mm;line-height:1.85}
+.ltr-page .notes{margin-top:3mm;font-size:3.3mm;line-height:1.7}
 .ltr-page .notes li{margin-bottom:.5mm}
+.ltr-page .tprog{width:100%;border-collapse:collapse;font-size:2.9mm;margin-top:3mm}
+.ltr-page .tprog th,.ltr-page .tprog td{border:.25mm solid #d6d6d6;padding:1.1mm 2mm;line-height:1.35;vertical-align:top;text-align:right}
+.ltr-page .tprog th{background:#111;color:#fff;font-weight:700;font-size:2.9mm}
+.ltr-page .tprog td.c{text-align:center;white-space:nowrap}
+.ltr-page .tprog td b{font-weight:800}
+.ltr-page .tprog tr.tot td{background:#f5f5f5;font-weight:800}
+.ltr-page .kv{display:grid;grid-template-columns:repeat(4,1fr);gap:2mm;margin-top:3mm}
+.ltr-page .kv div{background:#f5f5f5;border-radius:1.5mm;padding:1.5mm 3mm;font-size:2.9mm;line-height:1.4}
+.ltr-page .kv span{display:block;color:#6b6b6b;font-size:2.7mm}
+.ltr-page .kv b{font-size:3.4mm}
 .docs-list{display:grid;gap:6px}
 .docs-list label{display:flex;gap:10px;align-items:center;border:1px solid var(--line);border-radius:9px;padding:8px 12px;cursor:pointer;font-weight:700;font-size:.92rem}
 .docs-list label:has(input:checked){border-color:var(--brand);background:var(--brand-soft)}
@@ -327,6 +337,7 @@ code{font-family:ui-monospace,monospace;background:var(--line);padding:0 6px;bor
     <a href="#checklist">كل المتطلبات</a>
     <a href="#envelopes">الظروف</a>
     <a href="#letter">الخطابات والإقرارات</a>
+    <a href="#programs">البرامج</a>
     <a href="#tender">ملخص الكراسة</a>
   </nav></div></div>
 </header>
@@ -548,7 +559,9 @@ code{font-family:ui-monospace,monospace;background:var(--line);padding:0 6px;bor
       <label><input type="checkbox" data-doc="visit" checked>إقرار زيارة الموقع<small>يتعتمد من الكلية – المظروف الفني</small></label>
       <label><input type="checkbox" data-doc="labor" checked>إقرار الالتزام بالعمالة وقانون التأمينات<small>المظروف الفني</small></label>
       <label><input type="checkbox" data-doc="safety" checked>إقرار الالتزام بالتدريب والأمن والسلامة<small>المظروف الفني</small></label>
-      <label><input type="checkbox" data-doc="plan" checked>البرنامج الزمني للتوريد والتركيب والتشغيل<small>المظروف الفني</small></label>
+      <label><input type="checkbox" data-doc="plan" checked>البرنامج الزمني للتوريد والتركيب والتشغيل<small>تاب البرامج – المظروف الفني</small></label>
+      <label><input type="checkbox" data-doc="training" checked>برنامج التدريب العملي<small>تاب البرامج – المظروف الفني</small></label>
+      <label><input type="checkbox" data-doc="maint" checked>تصور عقد الصيانة وجدول الصيانة الدورية<small>تاب البرامج – المظروف الفني (من غير أسعار)</small></label>
     </div>
     <div class="envx-row">
       <button type="button" class="btn" id="docsPdf" style="border:0;cursor:pointer;font-family:inherit">نزّل المختار في PDF واحد</button>
@@ -579,7 +592,6 @@ code{font-family:ui-monospace,monospace;background:var(--line);padding:0 6px;bor
     <button type="button" data-d="visit" aria-pressed="false">زيارة الموقع</button>
     <button type="button" data-d="labor" aria-pressed="false">العمالة والتأمينات</button>
     <button type="button" data-d="safety" aria-pressed="false">التدريب والأمن والسلامة</button>
-    <button type="button" data-d="plan" aria-pressed="false">البرنامج الزمني</button>
   </div>
   <div class="card">
     <div class="envx-prev" id="ltrPrev" style="max-width:560px;margin:0 auto"></div>
@@ -594,9 +606,38 @@ code{font-family:ui-monospace,monospace;background:var(--line);padding:0 6px;bor
     <ul style="margin:0;padding-inline-start:18px">
       <li><b>التفويض:</b> يمضيه الممثل القانوني ويختمه. المندوب ياخده الأحد مع بطاقته وصورة السجل. لو الممثل القانوني هو اللي رايح، مش محتاجه.</li>
       <li><b>زيارة الموقع:</b> امضي واختم جزء الشركة، وبكرة العميد يمضي ويختم جزء "اعتماد الكلية". خد معاك نسخة من الـ Layout.</li>
-      <li><b>البرنامج الزمني:</b> مبني على شروط الكراسة: التوريد خلال 4 شهور (16 أسبوع) من أمر التوريد، والضمان سنة بزيارة صيانة كل 3 شهور. يمضيه الممثل القانوني ويختمه، ويتحط في المظروف الفني.</li>
       <li><b>العمالة والتأمينات، والتدريب والأمن والسلامة:</b> يمضيهم الممثل القانوني ويختمهم، ويتحطوا في المظروف الفني.</li>
       <li>كل الإقرارات اللي في المظروف الفني لازم تترقم مع باقي صفحات العرض.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ========== البرامج ========== -->
+<section class="view" id="v-programs" hidden>
+  <div>
+    <div class="eyebrow">مطلوبين في المظروف الفني – مقاس A4</div>
+    <h1>البرامج</h1>
+    <p class="lead">البرنامج الزمني، وبرنامج التدريب، وتصور عقد الصيانة، مبنيين على شروط الكراسة. بياخدوا اسم الممثل القانوني والتاريخ من تاب "الخطابات والإقرارات".</p>
+  </div>
+  <div class="env-tabs" id="progDocs" role="group" aria-label="البرنامج المعروض">
+    <button type="button" data-d="plan" aria-pressed="true">البرنامج الزمني</button>
+    <button type="button" data-d="training" aria-pressed="false">برنامج التدريب العملي</button>
+    <button type="button" data-d="maint" aria-pressed="false">تصور عقد الصيانة</button>
+  </div>
+  <div class="card">
+    <div class="envx-prev" id="progPrev" style="max-width:560px;margin:0 auto"></div>
+    <div class="envx-row" style="justify-content:center">
+      <button type="button" class="ghost" id="progOne">نزّل البرنامج ده بس</button>
+      <button type="button" class="btn" id="progBoth" style="border:0;cursor:pointer;font-family:inherit">نزّل البرامج التلاتة في PDF واحد</button>
+      <span class="lead" id="progMsg" role="status" style="font-size:.85rem"></span>
+    </div>
+  </div>
+  <div class="card">
+    <h2>مبنيين على إيه من الكراسة</h2>
+    <ul style="margin:0;padding-inline-start:18px">
+      <li><b>البرنامج الزمني:</b> التوريد خلال 4 شهور (16 أسبوع) من أمر التوريد، وتوقيع العقد خلال 15 يوم من التأمين النهائي، والضمان سنة بزيارة صيانة كل 3 شهور، والاستجابة للأعطال خلال 72 ساعة.</li>
+      <li><b>تصور عقد الصيانة:</b> الكراسة (صفحة 5 و6) طالبة تصور لعقد الصيانة الدوري وجدول الصيانة وقطع الغيار، شامل وغير شامل قطع الغيار، بعد انتهاء الضمان. <b>الأسعار بتاعته مكانها المظروف المالي</b>، والورقة دي فيها النطاق وعدد الزيارات بس.</li>
+      <li><b>برنامج التدريب:</b> الكراسة بتطلب التدريب بمقر الجامعة بعد التركيب ضمن التوريد والتشغيل. المدد والموضوعات اقتراح منا، راجعها وقولّي لو عايز تغيّر أي مدة.</li>
     </ul>
   </div>
 </section>
@@ -707,14 +748,14 @@ function tick(){const ms=DL-new Date(),el=document.getElementById("cd");
 tick(); setInterval(tick,30000);
 
 /* التابات على الـ hash */
-const VIEWS=["today","checklist","envelopes","letter","tender"];
+const VIEWS=["today","checklist","envelopes","letter","programs","tender"];
 function route(){const v=VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):"today";
   VIEWS.forEach(x=>document.getElementById("v-"+x).hidden=x!==v);
   document.querySelectorAll("#nav a").forEach(a=>{
     if(a.getAttribute("href")==="#"+v) a.setAttribute("aria-current","page");
     else a.removeAttribute("aria-current");
   });
-  if(v==="envelopes") fitEnv(); if(v==="letter") renderLetter(); window.scrollTo(0,0);}
+  if(v==="envelopes") fitEnv(); if(v==="letter") renderLetter(); if(v==="programs") renderProg(); window.scrollTo(0,0);}
 addEventListener("hashchange",route);
 
 /* ===== الظرف الحي ===== */
@@ -992,6 +1033,86 @@ async function savePdf(pages,name,msg,btn){
   }finally{btn.disabled=false;}
 }
 document.getElementById("ltrPdf").addEventListener("click",()=>savePdf([docHtml(ltrDoc)],DOCS[ltrDoc].file+".pdf",document.getElementById("ltrMsg"),document.getElementById("ltrPdf")));
+
+/* ===== البرامج ===== */
+const TRAINING=[
+  ["التعريف بالأجهزة","مكونات كل جهاز ومواصفاته الفنية وحدود التشغيل الآمن، وقراءة أدلة التشغيل والكتالوجات","نظري","يوم"],
+  ["التشغيل الأساسي","خطوات التجهيز والبدء والإيقاف، وضبط الإعدادات، والتعامل مع لوحات التحكم والبرمجيات المرفقة","عملي","يومين"],
+  ["التطبيقات والتجارب العملية","تنفيذ التجارب والتطبيقات التعليمية الخاصة بكل معمل على الأجهزة الموردة","عملي","٣ أيام"],
+  ["الصيانة الوقائية والدورية","جداول الصيانة، والتنظيف، والمعايرة، وفحص الأجزاء المستهلكة واستبدالها","عملي","يوم"],
+  ["الأعطال الشائعة","اكتشاف الأعطال البسيطة وطرق التعامل معها، ومتى وكيف يتم إبلاغ الشركة خلال فترة الضمان","عملي","يوم"],
+  ["الأمن والسلامة","قواعد السلامة الكهربية والميكانيكية أثناء التشغيل، ومهمات الوقاية، وإجراءات الطوارئ","نظري وعملي","نصف يوم"],
+  ["التقييم والتسليم","اختبار عملي للمتدربين، وتسليم أدلة التشغيل والصيانة، وشهادات حضور التدريب","عملي","نصف يوم"]
+];
+DOCS.training={file:"برنامج-التدريب-العملي",render:(L,d)=>docShell(L,d,`<div class="pad">
+    <div class="title">برنامج التدريب العملي</div>
+    <div class="subj"><b>بشأن:</b> ${TENDER_LINE}</div>
+    <div class="kv">
+      <div><span>المكان</span><b>معامل الكلية بمقر الجامعة</b></div>
+      <div><span>التوقيت</span><b>بعد التركيب والتشغيل التجريبي</b></div>
+      <div><span>المدة لكل معمل</span><b>٩ أيام عمل</b></div>
+      <div><span>المجموعة</span><b>حتى ١٠ متدربين</b></div>
+    </div>
+    <table class="tprog">
+      <thead><tr><th style="width:6mm">م</th><th style="width:34mm">الموضوع</th><th>المحتوى</th><th style="width:19mm">النوع</th><th style="width:16mm">المدة</th></tr></thead>
+      <tbody>${TRAINING.map((r,i)=>`<tr><td class="c">${i+1}</td><td><b>${r[0]}</b></td><td>${r[1]}</td><td class="c">${r[2]}</td><td class="c">${r[3]}</td></tr>`).join("")}
+      <tr class="tot"><td></td><td>الإجمالي</td><td>لكل معمل من المعامل المشارك فيها</td><td></td><td class="c">٩ أيام</td></tr></tbody>
+    </table>
+    <ul class="notes">
+      <li><b>المستهدفون:</b> أعضاء هيئة التدريس والفنيون والمختصون بالمعامل الذين تحددهم الكلية.</li>
+      <li><b>المدربون:</b> مهندسون متخصصون من الشركة، والتدريب باللغة العربية مع المصطلحات الفنية بالإنجليزية.</li>
+      <li>التدريب جزء من نطاق التوريد والتركيب والتشغيل، ويتم <b>بدون أي تكلفة إضافية</b> على الجامعة، وتُستلم الأجهزة بعد إتمامه.</li>
+      <li>دعم فني ومتابعة للمتدربين طوال فترة الضمان، مع إمكانية تكرار جلسة تدريب عند طلب الكلية.</li>
+    </ul>
+  </div>
+  <div class="grow"></div>
+  <div class="pad"><div class="sigs two">${repSig(L)}${stampC()}</div></div>`)};
+DOCS.maint={file:"تصور-عقد-الصيانة",render:(L,d)=>{
+  const Y=5, cells=y=>[1,2,3,4].map(q=>`<td class="c" style="background:${q===4?"#111":"#E5262A"};color:#fff;font-weight:800">${q===4?"شاملة":"دورية"}</td>`).join("");
+  return docShell(L,d,`<div class="pad">
+    <div class="title">تصور عقد الصيانة وجدول الصيانة الدورية</div>
+    <div class="subj"><b>بشأن:</b> ${TENDER_LINE}</div>
+    <div class="kv">
+      <div><span>مدة العقد</span><b>٥ سنوات</b></div>
+      <div><span>يبدأ</span><b>بعد انتهاء سنة الضمان</b></div>
+      <div><span>زيارات دورية</span><b>٤ زيارات في السنة</b></div>
+      <div><span>إجمالي الزيارات</span><b>٢٠ زيارة خلال ٥ سنين</b></div>
+    </div>
+    <table class="tprog">
+      <thead><tr><th>البند</th><th style="width:44mm">البديل (أ): شامل قطع الغيار</th><th style="width:44mm">البديل (ب): غير شامل قطع الغيار</th></tr></thead>
+      <tbody>
+        <tr><td><b>زيارات الصيانة الوقائية</b></td><td class="c">كل ٣ شهور (٤ / سنة)</td><td class="c">كل ٣ شهور (٤ / سنة)</td></tr>
+        <tr><td><b>الاستجابة لبلاغات الأعطال</b></td><td class="c">خلال ٧٢ ساعة – بدون حد للبلاغات</td><td class="c">خلال ٧٢ ساعة – بدون حد للبلاغات</td></tr>
+        <tr><td><b>المصنعية وانتقالات المهندسين</b></td><td class="c">مشمولة</td><td class="c">مشمولة</td></tr>
+        <tr><td><b>قطع الغيار المستبدلة</b></td><td class="c">مشمولة</td><td class="c">على حساب الجامعة بعد اعتماد عرض سعر</td></tr>
+        <tr><td><b>الفحص الشامل والمعايرة</b></td><td class="c">مرة كل سنة</td><td class="c">مرة كل سنة</td></tr>
+        <tr><td><b>تقارير الصيانة</b></td><td class="c">تقرير بعد كل زيارة</td><td class="c">تقرير بعد كل زيارة</td></tr>
+        <tr><td><b>توافر قطع الغيار</b></td><td class="c" colspan="2">الالتزام بتوفير قطع الغيار طوال مدة العقد</td></tr>
+      </tbody>
+    </table>
+    <table class="tprog" style="margin-top:3mm">
+      <thead><tr><th style="width:24mm">السنة</th><th>الربع الأول</th><th>الربع التاني</th><th>الربع التالت</th><th>الربع الرابع</th></tr></thead>
+      <tbody>${Array.from({length:Y},(_,i)=>`<tr><td class="c"><b>السنة ${["الأولى","الثانية","الثالثة","الرابعة","الخامسة"][i]}</b></td>${cells(i)}</tr>`).join("")}</tbody>
+    </table>
+    <ul class="notes">
+      <li><b>دورية:</b> تنظيف وفحص وضبط وتشغيل تجريبي لكل جهاز. <b>شاملة:</b> الزيارة الدورية + فحص شامل ومعايرة وتقرير سنوي بحالة الأجهزة.</li>
+      <li>قيمة عقد الصيانة للبديلين مقدمة في <b>المظروف المالي</b>، والجامعة تختار البديل المناسب.</li>
+    </ul>
+  </div>
+  <div class="grow"></div>
+  <div class="pad"><div class="sigs two">${repSig(L)}${stampC()}</div></div>`);
+}};
+let progDoc="plan";
+function renderProg(){
+  const box=document.getElementById("progPrev");
+  box.innerHTML=`<div class="envx-scale">${docHtml(progDoc)}</div>`;
+  const k=box.clientWidth/(210*MM); box.firstElementChild.style.transform=`scale(${k})`; box.style.height=(297*MM*k)+"px";
+  document.querySelectorAll("#progDocs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.d===progDoc?"true":"false"));
+}
+addEventListener("resize",()=>{if(!document.getElementById("v-programs").hidden) renderProg();});
+document.getElementById("progDocs").addEventListener("click",e=>{const b=e.target.closest("button");if(b){progDoc=b.dataset.d;renderProg();}});
+document.getElementById("progOne").addEventListener("click",()=>savePdf([docHtml(progDoc)],DOCS[progDoc].file+".pdf",document.getElementById("progMsg"),document.getElementById("progOne")));
+document.getElementById("progBoth").addEventListener("click",()=>savePdf([docHtml("plan"),docHtml("training"),docHtml("maint")],"البرامج-مناقصة-5.pdf",document.getElementById("progMsg"),document.getElementById("progBoth")));
 document.getElementById("docsPdf").addEventListener("click",()=>{
   const ks=[...document.querySelectorAll("#docsAll input:checked")].map(i=>i.dataset.doc), msg=document.getElementById("docsMsg");
   if(!ks.length){msg.textContent="اختار خطاب واحد على الأقل.";return;}
