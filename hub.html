@@ -968,7 +968,7 @@ document.getElementById("envPdf").addEventListener("click",async()=>{
 renderEnv();
 
 /* ===== الخطابات والإقرارات ===== */
-const LTR_KEY="thinker-letter-v3", LTR_DEFAULTS={sName:"",sTitle:"المدير",date:"",dName:"خالد خميس علي عبدالعاطي رحيم",dId:"",dTitle:"مسؤول التعاقدات والمناقصات",vDate:"",vName:""};
+const LTR_KEY="thinker-letter-v4", LTR_DEFAULTS={sName:"",sTitle:"المدير",date:"",dName:"خالد خميس علي عبدالعاطي رحيم",dId:"",dTitle:"مسؤول التعاقدات والمناقصات",vDate:"",vName:"خالد خميس علي عبدالعاطي رحيم"};
 let ltr={...LTR_DEFAULTS}; try{Object.assign(ltr,JSON.parse(localStorage.getItem(LTR_KEY)||"{}"))}catch(e){}
 let ltrDoc="auth";
 const fillv=(v,cls="")=>`<span class="fill ${cls}">${v?esc(v):"&nbsp;"}</span>`;
