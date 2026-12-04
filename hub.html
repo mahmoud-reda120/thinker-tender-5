@@ -660,7 +660,7 @@ code{font-family:ui-monospace,monospace;background:var(--line);padding:0 6px;bor
       <label for="l-sTitle">صفته<input id="l-sTitle" data-l="sTitle"></label>
       <label for="l-date">تاريخ الخطابات<input id="l-date" data-l="date"></label>
       <label for="l-dName">اسم المندوب (للتفويض)<input id="l-dName" data-l="dName"></label>
-      <label for="l-dId">رقمه القومي<input id="l-dId" data-l="dId" dir="ltr" inputmode="numeric" maxlength="14"></label>
+      <label for="l-dId">رقمه القومي (اختياري – لو فاضي مش هيظهر)<input id="l-dId" data-l="dId" dir="ltr" inputmode="numeric" maxlength="14"></label>
       <label for="l-dTitle">وظيفته في الشركة<input id="l-dTitle" data-l="dTitle"></label>
       <label for="l-vDate">تاريخ زيارة الموقع<input id="l-vDate" data-l="vDate"></label>
       <label for="l-vName">اسم اللي زار الموقع<input id="l-vName" data-l="vName"></label>
@@ -1000,7 +1000,7 @@ const DOCS={
     <div class="subj"><b>الموضوع:</b> تفويض بتسليم العطاء وحضور جلسة فتح المظاريف الفنية – المناقصة العامة رقم (٥) للعام المالي ٢٠٢٧/٢٠٢٦</div>
     <div class="body">
       تتشرف <b>${esc(d.nameAr)}</b> بتفويض السيد / ${fillv(L.dName,"w")} بصفته / ${fillv(L.dTitle)} بالشركة،
-      ويحمل بطاقة رقم قومي / ${fillv(L.dId,"num w")}، في تسليم عطاء الشركة وحضور جلسة فتح المظاريف الفنية الخاصة
+      ${L.dId?`ويحمل بطاقة رقم قومي / ${fillv(L.dId,"num w")}، `:""}في تسليم عطاء الشركة وحضور جلسة فتح المظاريف الفنية الخاصة
       بالمناقصة العامة رقم (٥) للعام المالي ٢٠٢٧/٢٠٢٦، العملية الخاصة بتوريد الأجهزة اللازمة للبرامج الخاصة بكلية تكنولوجيا الصناعة والطاقة
       لجامعة برج العرب التكنولوجية، والمقرر انعقادها يوم الأحد الموافق ٦ / ١٢ / ٢٠٢٦ الساعة الثانية عشرة ظهراً،
       والتوقيع على كشوف الحضور نيابةً عن الشركة.
