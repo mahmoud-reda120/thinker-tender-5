@@ -334,6 +334,7 @@ code{font-family:ui-monospace,monospace;background:var(--line);padding:0 6px;bor
   </div></div>
   <div class="gut"><div class="inner"><nav id="nav">
     <a href="#today">مطلوب الخميس</a>
+    <a href="#needs">المتطلبات</a>
     <a href="#checklist">كل المتطلبات</a>
     <a href="#envelopes">الظروف</a>
     <a href="#letter">الخطابات والإقرارات</a>
@@ -398,6 +399,89 @@ code{font-family:ui-monospace,monospace;background:var(--line);padding:0 6px;bor
         </ul></div>
     </div>
   </div>
+</section>
+
+<!-- ========== المتطلبات ========== -->
+<section class="view" id="v-needs" hidden>
+  <div>
+    <div class="eyebrow">قبل الأحد 6/12 الساعة 12 الضهر</div>
+    <h1>المتطلبات</h1>
+    <p class="lead">كل اللي محتاج تجهزه وتشتريه وتطبعه وتمضيه وتقفله، عشان ما تنساش حاجة. علّم على اللي خلص.</p>
+  </div>
+  <div class="card">
+    <div class="prog"><span class="num" id="nPct">0%</span><div class="bar"><i id="nBar"></i></div><span class="lead"><span id="nDone" class="fig">0</span> من <span id="nTotal" class="fig">0</span> خلص</span></div>
+    <p class="lead" style="font-size:.82rem;margin-top:6px">العلامات بتتحفظ في المتصفح على الجهاز ده.</p>
+  </div>
+  <div class="card hot"><h2>⚠️ حاجات لسه معلّقة <span class="count" data-count="nopen"></span></h2><p class="lead" style="font-size:.85rem;margin:0 0 6px">اتكلمنا عليها ولسه ما اتقفلتش. دي الأهم.</p>
+    <ul class="check" data-group="nopen">
+<li><label><input type="checkbox" data-k="n_open0"><span class="t"><b>شهادة سداد التأمينات الاجتماعية</b> <span class="pill gov">جهة حكومية</span><small>لو ما اتجابتش الخميس، اتصرف فيها بأي طريقة قبل الأحد، أو جهّز الموقف التأميني للمنشأة.</small></span></label></li>
+<li><label><input type="checkbox" data-k="n_open1"><span class="t"><b>اعتماد إقرار زيارة الموقع من الكلية</b> <span class="pill gov">الجامعة</span><small>إمضاء العميد وختم الكلية على جزء «اعتماد الكلية».</small></span></label></li>
+<li><label><input type="checkbox" data-k="n_open2"><span class="t"><b>رقم البطاقة الضريبية الصح</b><small>بيان سابقة الأعمال فيه 779-957-644، والظروف فيها 56162161561. راجع البطاقة نفسها ووحّد الرقم في كل الورق.</small></span></label></li>
+<li><label><input type="checkbox" data-k="n_open3"><span class="t"><b>السجل التجاري الجديد</b><small>ابعتهولي عشان أحدّث البيانات في كل الورق، وتطبع منه صورة للمظروف وصورة للمندوب.</small></span></label></li>
+<li><label><input type="checkbox" data-k="n_open4"><span class="t"><b>الرقم القومي للأستاذ خالد خميس (مسؤول التعاقدات والمناقصات)</b><small>من بطاقته، واكتبه في خطاب التفويض. اسمه ووظيفته متكتبين فيه خلاص.</small></span></label></li>
+<li><label><input type="checkbox" data-k="n_open5"><span class="t"><b>ملحق المواصفات الفنية لكل بند</b><small>من غيره مفيش عرض فني. اتأكد إنه معاك.</small></span></label></li>
+<li><label><input type="checkbox" data-k="n_open6"><span class="t"><b>الكتالوجات لكل جهاز</b><small>نفس الموديل اللي في العرض بالظبط، من موقع الشركة المصنعة، مترقمة بأرقام البنود.</small></span></label></li>
+<li><label><input type="checkbox" data-k="n_open7"><span class="t"><b>عروض الأسعار لكل جهاز</b><small>عشان جدول الأسعار في العرض المالي.</small></span></label></li>
+<li><label><input type="checkbox" data-k="n_open8"><span class="t"><b>قرار نهائي بالبنود اللي داخل فيها</b><small>الصفحة متعلّم فيها على الـ 11 بند. أي بند ناقصه كتالوج أو سعر، شيله وعدّل إقرار صفحة 2.</small></span></label></li>
+<li><label><input type="checkbox" data-k="n_open9"><span class="t"><b>قسم «الشركاء الخارجيين» في سابقة الأعمال</b><small>فيه «سينكر» (اسم الشركة غلط) و«جامعة أسيوط». قرّر: يتشال ولا يتعدّل.</small></span></label></li>
+    </ul></div>
+  <div class="card"><h2>🛒 مشتريات وأدوات <span class="count" data-count="nbuy"></span></h2>
+    <ul class="check" data-group="nbuy">
+<li><label><input type="checkbox" data-k="n_buy0"><span class="t"><b>ختم الشركة + ختّامة (حبر)</b><small>ختم بالحبر على كل صفحة، فخلّي معاك ختّامة مليانة واحتياطي.</small></span></label></li>
+<li><label><input type="checkbox" data-k="n_buy1"><span class="t"><b>ظرفين C4 (229 × 324) للفني والمالي</b><small>خد 2 زيادة احتياطي لو حاجة باظت في الطباعة.</small></span></label></li>
+<li><label><input type="checkbox" data-k="n_buy2"><span class="t"><b>ظرف B4 (250 × 350) للخارجي</b><small>وواحد احتياطي.</small></span></label></li>
+<li><label><input type="checkbox" data-k="n_buy3"><span class="t"><b>3 فلاشات</b><small>واحدة للفني، وواحدة للمالي، وواحدة احتياطي معاك.</small></span></label></li>
+<li><label><input type="checkbox" data-k="n_buy4"><span class="t"><b>ستيكرات أو ماركر</b><small>تكتب على كل فلاشة: «العرض الفني – ثينكر – مناقصة 5» و«العرض المالي – …».</small></span></label></li>
+<li><label><input type="checkbox" data-k="n_buy5"><span class="t"><b>رزمة ورق A4 + حبر الطابعة</b><small>الطباعة كتير: العرض الفني والكتالوجات لوحدهم مئات الصفحات.</small></span></label></li>
+<li><label><input type="checkbox" data-k="n_buy6"><span class="t"><b>حافظة للمستندات الإدارية</b><small>الكراسة طالبة المستندات الإدارية في حافظة مستقلة جوه المظروف الفني.</small></span></label></li>
+<li><label><input type="checkbox" data-k="n_buy7"><span class="t"><b>ملفات وفواصل</b><small>فاصل لكل بند في العرض الفني والكتالوجات.</small></span></label></li>
+<li><label><input type="checkbox" data-k="n_buy8"><span class="t"><b>دباسة كبيرة ودبابيس + شريط لاصق شفاف</b></span></label></li>
+<li><label><input type="checkbox" data-k="n_buy9"><span class="t"><b>قلم أزرق للإمضاء</b></span></label></li>
+    </ul></div>
+  <div class="card"><h2>🖨️ اطبع <span class="count" data-count="nprn"></span></h2><p class="lead" style="font-size:.85rem;margin:0 0 6px">كل الحاجات دي موجودة في الموقع أو على جهازك.</p>
+    <ul class="check" data-group="nprn">
+<li><label><input type="checkbox" data-k="n_prn0"><span class="t"><b>الظروف: الفني والمالي C4، والخارجي B4</b><small>وش وضهر، من فولدر «ظروف المناقصة» في الداونلود. اطبع بالمقاس الفعلي، وفعّل طباعة الخلفيات عشان الألوان تطلع.</small></span></label></li>
+<li><label><input type="checkbox" data-k="n_prn1"><span class="t"><b>خطاب التفويض</b><small>تاب «الخطابات والإقرارات». بعد ما تكتب بيانات المندوب والممثل القانوني الجديد.</small></span></label></li>
+<li><label><input type="checkbox" data-k="n_prn2"><span class="t"><b>إقرار زيارة الموقع</b><small>لو لسه ما اتطبعش قبل الاعتماد.</small></span></label></li>
+<li><label><input type="checkbox" data-k="n_prn3"><span class="t"><b>إقرار العمالة والتأمينات + إقرار التدريب والأمن والسلامة</b></span></label></li>
+<li><label><input type="checkbox" data-k="n_prn4"><span class="t"><b>البرنامج الزمني + برنامج التدريب + تصور عقد الصيانة</b><small>تاب «البرامج».</small></span></label></li>
+<li><label><input type="checkbox" data-k="n_prn5"><span class="t"><b>بيان سابقة الأعمال</b><small>بعد ما نقفل قسم الشركاء ورقم البطاقة الضريبية.</small></span></label></li>
+<li><label><input type="checkbox" data-k="n_prn6"><span class="t"><b>الرسم الهندسي (Layout)</b></span></label></li>
+<li><label><input type="checkbox" data-k="n_prn7"><span class="t"><b>قائمة الكوادر والمهندسين + السير الذاتية</b></span></label></li>
+<li><label><input type="checkbox" data-k="n_prn8"><span class="t"><b>العرض الفني بند بند + الكتالوجات</b></span></label></li>
+<li><label><input type="checkbox" data-k="n_prn9"><span class="t"><b>العرض المالي (جدول الأسعار بالأرقام والحروف)</b></span></label></li>
+<li><label><input type="checkbox" data-k="n_prn10"><span class="t"><b>صور المستندات الإدارية</b><small>السجل التجاري الجديد، البطاقة الضريبية، شهادة القيمة المضافة، عقد التأسيس، إيصال الكراسة، إيصال أو خطاب التأمين الابتدائي، شهادة التأمينات.</small></span></label></li>
+<li><label><input type="checkbox" data-k="n_prn11"><span class="t"><b>صورة إضافية من السجل التجاري للمندوب</b><small>ياخدها معاه مع خطاب التفويض.</small></span></label></li>
+    </ul></div>
+  <div class="card"><h2>✍️ إمضاء وختم وترقيم <span class="count" data-count="nsig"></span></h2>
+    <ul class="check" data-group="nsig">
+<li><label><input type="checkbox" data-k="n_sig0"><span class="t"><b>كراسة الشروط الأصلية: إمضاء وختم على كل صفحة</b><small>والإقرار اللي في صفحة 2 مكتوب فيه البنود المشارك بيها بس.</small></span></label></li>
+<li><label><input type="checkbox" data-k="n_sig1"><span class="t"><b>ترقيم كل صفحات العرض الفني بالتسلسل</b><small>أي ورقة من غير رقم أو ختم بتتعامل كأنها مش موجودة.</small></span></label></li>
+<li><label><input type="checkbox" data-k="n_sig2"><span class="t"><b>ترقيم كل صفحات العرض المالي بالتسلسل</b></span></label></li>
+<li><label><input type="checkbox" data-k="n_sig3"><span class="t"><b>إمضاء وختم كل الإقرارات والبرامج</b><small>من الممثل القانوني الجديد.</small></span></label></li>
+<li><label><input type="checkbox" data-k="n_sig4"><span class="t"><b>مراجعة العرض المالي: مفيش كشط ولا محو</b><small>أي تصحيح يتكتب تاني بالأرقام والحروف ويتمضي ويتختم جنبه.</small></span></label></li>
+    </ul></div>
+  <div class="card"><h2>💾 الفلاشات <span class="count" data-count="nusb"></span></h2>
+    <ul class="check" data-group="nusb">
+<li><label><input type="checkbox" data-k="n_usb0"><span class="t"><b>فلاشة الفني: العرض الفني كامل PDF بعد الإمضاء والختم (اسكان)</b><small>ومعاه الكتالوجات. ممنوع أي سعر عليها.</small></span></label></li>
+<li><label><input type="checkbox" data-k="n_usb1"><span class="t"><b>فلاشة المالي: العرض المالي PDF بعد الإمضاء والختم</b></span></label></li>
+<li><label><input type="checkbox" data-k="n_usb2"><span class="t"><b>جرّب تفتح الفلاشتين على جهاز تاني</b><small>عشان تتأكد إن الملفات بتفتح.</small></span></label></li>
+    </ul></div>
+  <div class="card"><h2>📦 التقفيل <span class="count" data-count="npack"></span></h2><p class="lead" style="font-size:.85rem;margin:0 0 6px">بالترتيب ده.</p>
+    <ul class="check" data-group="npack">
+<li><label><input type="checkbox" data-k="n_pack0"><span class="t"><b>المظروف الفني</b><small>جواه: حافظة المستندات الإدارية + العرض الفني + الكتالوجات + الإقرارات + البرامج + سابقة الأعمال + الـ Layout + الكوادر + فلاشة الفني.</small></span></label></li>
+<li><label><input type="checkbox" data-k="n_pack1"><span class="t"><b>المظروف المالي</b><small>جواه: العرض المالي + شهادة المكون المصري (لو في منتج محلي) + فلاشة المالي.</small></span></label></li>
+<li><label><input type="checkbox" data-k="n_pack2"><span class="t"><b>قفل كل ظرف وختم وإمضاء على حرف اللسان</b></span></label></li>
+<li><label><input type="checkbox" data-k="n_pack3"><span class="t"><b>الظرفين جوه المظروف الخارجي، وقفله وختمه</b></span></label></li>
+<li><label><input type="checkbox" data-k="n_pack4"><span class="t"><b>مراجعة نهائية على جدول صفحة 10 في الكراسة</b><small>الـ 12 بند: «تم التقديم نعم/لا».</small></span></label></li>
+    </ul></div>
+  <div class="card"><h2>📅 يوم الأحد <span class="count" data-count="nsun"></span></h2>
+    <ul class="check" data-group="nsun">
+<li><label><input type="checkbox" data-k="n_sun0"><span class="t"><b>المندوب معاه خطاب التفويض الأصل + بطاقته + صورة السجل الجديد</b></span></label></li>
+<li><label><input type="checkbox" data-k="n_sun1"><span class="t"><b>الوصول بدري: التسليم قبل 12 الضهر</b><small>الإدارة العامة للتعاقدات – مدينة برج العرب الجديدة – حي الجامعات. أي تأخير ولو دقيقة بيستبعد العطاء.</small></span></label></li>
+<li><label><input type="checkbox" data-k="n_sun2"><span class="t"><b>ختم الشركة مع المندوب</b><small>لو احتاج يختم على أي حاجة هناك.</small></span></label></li>
+<li><label><input type="checkbox" data-k="n_sun3"><span class="t"><b>نسخة احتياطية من كل حاجة</b><small>فلاشة احتياطي ونسخ ورق من المستندات الأساسية.</small></span></label></li>
+    </ul></div>
 </section>
 
 <!-- ========== كل المتطلبات ========== -->
@@ -717,6 +801,9 @@ function update(){
   document.getElementById("doneN").textContent=d;
   document.getElementById("totalN").textContent=all.length;
   document.getElementById("barFill").style.width=p+"%";
+  const nb=[...document.querySelectorAll("#v-needs ul.check input")], nd=nb.filter(c=>c.checked).length, np=Math.round(nd/nb.length*100);
+  document.getElementById("nPct").textContent=np+"%"; document.getElementById("nDone").textContent=nd;
+  document.getElementById("nTotal").textContent=nb.length; document.getElementById("nBar").style.width=np+"%";
   document.querySelectorAll("[data-count]").forEach(el=>{
     const l=[...document.querySelectorAll(`ul[data-group="${el.dataset.count}"] input`)], n=l.filter(c=>c.checked).length;
     el.textContent=`${n} / ${l.length}`; el.classList.toggle("done",n===l.length);
@@ -748,7 +835,7 @@ function tick(){const ms=DL-new Date(),el=document.getElementById("cd");
 tick(); setInterval(tick,30000);
 
 /* التابات على الـ hash */
-const VIEWS=["today","checklist","envelopes","letter","programs","tender"];
+const VIEWS=["today","needs","checklist","envelopes","letter","programs","tender"];
 function route(){const v=VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):"today";
   VIEWS.forEach(x=>document.getElementById("v-"+x).hidden=x!==v);
   document.querySelectorAll("#nav a").forEach(a=>{
@@ -881,7 +968,7 @@ document.getElementById("envPdf").addEventListener("click",async()=>{
 renderEnv();
 
 /* ===== الخطابات والإقرارات ===== */
-const LTR_KEY="thinker-letter-v1", LTR_DEFAULTS={sName:"",sTitle:"المدير",date:"",dName:"",dId:"",dTitle:"",vDate:"",vName:""};
+const LTR_KEY="thinker-letter-v3", LTR_DEFAULTS={sName:"",sTitle:"المدير",date:"",dName:"خالد خميس علي عبدالعاطي رحيم",dId:"",dTitle:"مسؤول التعاقدات والمناقصات",vDate:"",vName:""};
 let ltr={...LTR_DEFAULTS}; try{Object.assign(ltr,JSON.parse(localStorage.getItem(LTR_KEY)||"{}"))}catch(e){}
 let ltrDoc="auth";
 const fillv=(v,cls="")=>`<span class="fill ${cls}">${v?esc(v):"&nbsp;"}</span>`;
