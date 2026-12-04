@@ -235,6 +235,67 @@ code{font-family:ui-monospace,monospace;background:var(--line);padding:0 6px;bor
 .envx-page.narrow .sign{width:34mm;font-size:2.6mm}
 .envx-page.narrow .sign.r{right:8mm} .envx-page.narrow .sign.l{left:8mm}
 .envx-page.narrow .seal{width:38mm;height:38mm}
+/* ===== الخطابات والإقرارات (A4) ===== */
+.ltr-page{--red:#E5262A;--ink:#111;--gray:#6b6b6b;--tint:#f5f5f5;width:210mm;height:297mm;background:#fff;color:#111;position:relative;overflow:hidden;font-family:"Cairo",sans-serif;direction:rtl;font-size:3.9mm;line-height:1.85;display:flex;flex-direction:column}
+.ltr-page *{box-sizing:border-box}
+.ltr-page .topbar{flex:0 0 5mm;background:var(--ink);position:relative}
+.ltr-page .topbar::after{content:"";position:absolute;top:0;right:0;width:42%;height:100%;background:var(--red);clip-path:polygon(0 0,100% 0,100% 100%,5mm 100%)}
+.ltr-page .pad{padding:0 17mm}
+.ltr-page .lh{display:flex;justify-content:space-between;align-items:center;gap:8mm;margin-top:7mm;padding-bottom:4mm;border-bottom:.4mm solid #e2e2e2}
+.ltr-page .lh .id{border-right:1.2mm solid var(--red);padding-right:4mm}
+.ltr-page .lh .id b{display:block;font-size:5.8mm;font-weight:900;line-height:1.35}
+.ltr-page .lh .id .lat{direction:ltr;text-align:right;font-family:"Montserrat",sans-serif;font-weight:800;font-size:2.7mm;letter-spacing:.8mm;color:var(--gray)}
+.ltr-page .lh .id .ad{font-size:2.9mm;color:var(--gray);line-height:1.55;margin-top:.8mm;max-width:105mm}
+.ltr-page .lh img{height:22mm;width:auto;display:block}
+.ltr-page .meta-row{display:flex;justify-content:space-between;margin-top:4mm;font-size:3.4mm;color:var(--gray)}
+.ltr-page .meta-row b{color:#111;font-weight:700}
+.ltr-page .title{text-align:center;font-size:6.6mm;font-weight:900;margin-top:5mm;line-height:1.4}
+.ltr-page .to{margin-top:5mm;font-weight:700;font-size:4.1mm;line-height:1.7}
+.ltr-page .to .u{font-weight:900;font-size:4.7mm}
+.ltr-page .greet{margin-top:2.5mm;font-weight:700}
+.ltr-page .subj{margin-top:4mm;background:var(--tint);border-right:2mm solid var(--red);padding:3mm 5mm;font-size:3.8mm;line-height:1.7}
+.ltr-page .subj b{color:var(--red)}
+.ltr-page .body{margin-top:5mm;text-align:justify;font-size:3.95mm;line-height:2}
+.ltr-page .body ol{margin:2mm 0 0;padding-inline-start:6mm}
+.ltr-page .body li{margin-bottom:1mm}
+.ltr-page .fill{display:inline-block;min-width:45mm;border-bottom:.4mm dotted #777;font-weight:800;text-align:center;line-height:1.45;padding:0 2mm}
+.ltr-page .fill.w{min-width:70mm}
+.ltr-page .fill.num{font-family:"Montserrat","Cairo",sans-serif;direction:ltr}
+.ltr-page .close{margin-top:4mm;font-weight:700}
+.ltr-page .grow{flex:1 1 0;min-height:4mm}
+.ltr-page .sigs{display:grid;grid-template-columns:1fr 1fr auto;gap:6mm;align-items:end}
+.ltr-page .sigs.two{grid-template-columns:1fr auto}
+.ltr-page .sig{border:.4mm dashed #999;border-radius:2mm;padding:2.5mm 4.5mm 3mm;font-size:3.3mm;line-height:1.6}
+.ltr-page .sig .t{font-weight:900;font-size:3.7mm;margin-bottom:1mm}
+.ltr-page .sig .k{color:var(--gray);font-size:3mm}
+.ltr-page .sig .v{font-weight:800;min-height:5mm}
+.ltr-page .sig .line{border-bottom:.4mm dotted #777;height:8mm}
+.ltr-page .stampc{width:32mm;height:32mm;border-radius:50%;border:.7mm dashed var(--red);display:grid;place-content:center;text-align:center;color:var(--red);font-weight:800;font-size:3.1mm}
+.ltr-page .stampc.k{border-color:#111;color:#111}
+.ltr-page .approve{border:.6mm solid #111;border-radius:2.5mm;padding:3mm 5mm;margin-top:5mm}
+.ltr-page .approve .h{font-weight:900;font-size:4.3mm;border-bottom:.4mm solid #ddd;padding-bottom:1.5mm;margin-bottom:2mm}
+.ltr-page .approve .ln{border-bottom:.4mm dotted #777;height:7mm}
+.ltr-page .approve .k{color:var(--gray);font-size:3.1mm;margin-top:1.5mm}
+.ltr-page .foot{flex:0 0 12mm;margin-top:6mm;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:space-between;font-size:3mm}
+.ltr-page .foot .c{display:flex;gap:5mm;direction:ltr}
+.ltr-page .foot .c span::before{content:"●";color:var(--red);margin-right:1.5mm;font-size:2.2mm;vertical-align:middle}
+.ltr-page .wm{font-family:"Montserrat",sans-serif;font-weight:900;letter-spacing:.8mm;direction:ltr;font-size:3.8mm}
+.ltr-page .wm i{font-style:normal;color:var(--red)}
+.ltr-page .gantt{width:100%;border-collapse:collapse;font-size:3.05mm;margin-top:4mm;table-layout:fixed}
+.ltr-page .gantt th,.ltr-page .gantt td{border:.25mm solid #d6d6d6;padding:1.2mm 1mm;text-align:center;line-height:1.35}
+.ltr-page .gantt th{background:#111;color:#fff;font-weight:700;font-size:2.8mm}
+.ltr-page .gantt th.m{background:#E5262A}
+.ltr-page .gantt td.n{text-align:right;font-weight:700;padding-right:2mm}
+.ltr-page .gantt td.on{background:#E5262A}
+.ltr-page .gantt td.on.b{background:#111}
+.ltr-page .gantt td.d{font-size:2.8mm;color:#6b6b6b}
+.ltr-page .notes{margin-top:4mm;font-size:3.5mm;line-height:1.85}
+.ltr-page .notes li{margin-bottom:.5mm}
+.docs-list{display:grid;gap:6px}
+.docs-list label{display:flex;gap:10px;align-items:center;border:1px solid var(--line);border-radius:9px;padding:8px 12px;cursor:pointer;font-weight:700;font-size:.92rem}
+.docs-list label:has(input:checked){border-color:var(--brand);background:var(--brand-soft)}
+.docs-list input{accent-color:var(--brand);width:18px;height:18px}
+.docs-list small{color:var(--muted);font-weight:600;margin-inline-start:auto;font-size:.78rem}
 /* ظرف ثينكر العام */
 .envx-page .co-head{display:flex;justify-content:space-between;align-items:center;gap:8mm;margin-top:12mm}
 .envx-page .co-logo{height:34mm;flex:0 0 auto}
@@ -265,6 +326,7 @@ code{font-family:ui-monospace,monospace;background:var(--line);padding:0 6px;bor
     <a href="#today">مطلوب الخميس</a>
     <a href="#checklist">كل المتطلبات</a>
     <a href="#envelopes">الظروف</a>
+    <a href="#letter">الخطابات والإقرارات</a>
     <a href="#tender">ملخص الكراسة</a>
   </nav></div></div>
 </header>
@@ -471,6 +533,74 @@ code{font-family:ui-monospace,monospace;background:var(--line);padding:0 6px;bor
   </div>
 </section>
 
+<!-- ========== الخطابات والإقرارات ========== -->
+<section class="view" id="v-letter" hidden>
+  <div>
+    <div class="eyebrow">مقاس A4 – بهوية ثينكر</div>
+    <h1>الخطابات والإقرارات</h1>
+    <p class="lead">راجع كل خطاب، واكتب البيانات، وبعدين نزّل الكل في PDF واحد عشان ما تنساش حاجة. أي خانة تسيبها فاضية بتطلع سطر منقّط تكتبه بإيدك.</p>
+  </div>
+
+  <div class="card">
+    <h2>نزّل الكل مرة واحدة</h2>
+    <div class="docs-list" id="docsAll">
+      <label><input type="checkbox" data-doc="auth" checked>خطاب التفويض لحضور الجلسة<small>للمندوب – مش بيتحط في الظرف</small></label>
+      <label><input type="checkbox" data-doc="visit" checked>إقرار زيارة الموقع<small>يتعتمد من الكلية – المظروف الفني</small></label>
+      <label><input type="checkbox" data-doc="labor" checked>إقرار الالتزام بالعمالة وقانون التأمينات<small>المظروف الفني</small></label>
+      <label><input type="checkbox" data-doc="safety" checked>إقرار الالتزام بالتدريب والأمن والسلامة<small>المظروف الفني</small></label>
+      <label><input type="checkbox" data-doc="plan" checked>البرنامج الزمني للتوريد والتركيب والتشغيل<small>المظروف الفني</small></label>
+    </div>
+    <div class="envx-row">
+      <button type="button" class="btn" id="docsPdf" style="border:0;cursor:pointer;font-family:inherit">نزّل المختار في PDF واحد</button>
+      <span class="lead" id="docsMsg" role="status" style="font-size:.85rem"></span>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>البيانات</h2>
+    <div class="envx-form" id="ltrForm">
+      <label for="l-sName">اسم الممثل القانوني (اللي هيمضي)<input id="l-sName" data-l="sName"></label>
+      <label for="l-sTitle">صفته<input id="l-sTitle" data-l="sTitle"></label>
+      <label for="l-date">تاريخ الخطابات<input id="l-date" data-l="date"></label>
+      <label for="l-dName">اسم المندوب (للتفويض)<input id="l-dName" data-l="dName"></label>
+      <label for="l-dId">رقمه القومي<input id="l-dId" data-l="dId" dir="ltr" inputmode="numeric" maxlength="14"></label>
+      <label for="l-dTitle">وظيفته في الشركة<input id="l-dTitle" data-l="dTitle"></label>
+      <label for="l-vDate">تاريخ زيارة الموقع<input id="l-vDate" data-l="vDate"></label>
+      <label for="l-vName">اسم اللي زار الموقع<input id="l-vName" data-l="vName"></label>
+    </div>
+    <div class="envx-row">
+      <button type="button" class="ghost" id="ltrClear">امسح البيانات</button>
+      <span class="lead" style="font-size:.8rem">البيانات بتتحفظ على الجهاز ده بس، ومش بتترفع في أي حتة.</span>
+    </div>
+  </div>
+
+  <div class="env-tabs" id="ltrDocs" role="group" aria-label="الخطاب المعروض">
+    <button type="button" data-d="auth" aria-pressed="true">التفويض</button>
+    <button type="button" data-d="visit" aria-pressed="false">زيارة الموقع</button>
+    <button type="button" data-d="labor" aria-pressed="false">العمالة والتأمينات</button>
+    <button type="button" data-d="safety" aria-pressed="false">التدريب والأمن والسلامة</button>
+    <button type="button" data-d="plan" aria-pressed="false">البرنامج الزمني</button>
+  </div>
+  <div class="card">
+    <div class="envx-prev" id="ltrPrev" style="max-width:560px;margin:0 auto"></div>
+    <div class="envx-row" style="justify-content:center">
+      <button type="button" class="ghost" id="ltrPdf">نزّل الخطاب ده بس</button>
+      <span class="lead" id="ltrMsg" role="status" style="font-size:.85rem"></span>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>إزاي تستخدمهم</h2>
+    <ul style="margin:0;padding-inline-start:18px">
+      <li><b>التفويض:</b> يمضيه الممثل القانوني ويختمه. المندوب ياخده الأحد مع بطاقته وصورة السجل. لو الممثل القانوني هو اللي رايح، مش محتاجه.</li>
+      <li><b>زيارة الموقع:</b> امضي واختم جزء الشركة، وبكرة العميد يمضي ويختم جزء "اعتماد الكلية". خد معاك نسخة من الـ Layout.</li>
+      <li><b>البرنامج الزمني:</b> مبني على شروط الكراسة: التوريد خلال 4 شهور (16 أسبوع) من أمر التوريد، والضمان سنة بزيارة صيانة كل 3 شهور. يمضيه الممثل القانوني ويختمه، ويتحط في المظروف الفني.</li>
+      <li><b>العمالة والتأمينات، والتدريب والأمن والسلامة:</b> يمضيهم الممثل القانوني ويختمهم، ويتحطوا في المظروف الفني.</li>
+      <li>كل الإقرارات اللي في المظروف الفني لازم تترقم مع باقي صفحات العرض.</li>
+    </ul>
+  </div>
+</section>
+
 <!-- ========== ملخص الكراسة ========== -->
 <section class="view" id="v-tender" hidden>
   <div>
@@ -577,14 +707,14 @@ function tick(){const ms=DL-new Date(),el=document.getElementById("cd");
 tick(); setInterval(tick,30000);
 
 /* التابات على الـ hash */
-const VIEWS=["today","checklist","envelopes","tender"];
+const VIEWS=["today","checklist","envelopes","letter","tender"];
 function route(){const v=VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):"today";
   VIEWS.forEach(x=>document.getElementById("v-"+x).hidden=x!==v);
   document.querySelectorAll("#nav a").forEach(a=>{
     if(a.getAttribute("href")==="#"+v) a.setAttribute("aria-current","page");
     else a.removeAttribute("aria-current");
   });
-  if(v==="envelopes") fitEnv(); window.scrollTo(0,0);}
+  if(v==="envelopes") fitEnv(); if(v==="letter") renderLetter(); window.scrollTo(0,0);}
 addEventListener("hashchange",route);
 
 /* ===== الظرف الحي ===== */
@@ -708,6 +838,165 @@ document.getElementById("envPdf").addEventListener("click",async()=>{
   }finally{btn.disabled=false;}
 });
 renderEnv();
+
+/* ===== الخطابات والإقرارات ===== */
+const LTR_KEY="thinker-letter-v1", LTR_DEFAULTS={sName:"",sTitle:"المدير",date:"",dName:"",dId:"",dTitle:"",vDate:"",vName:""};
+let ltr={...LTR_DEFAULTS}; try{Object.assign(ltr,JSON.parse(localStorage.getItem(LTR_KEY)||"{}"))}catch(e){}
+let ltrDoc="auth";
+const fillv=(v,cls="")=>`<span class="fill ${cls}">${v?esc(v):"&nbsp;"}</span>`;
+const TENDER_LINE="المناقصة العامة رقم (٥) للعام المالي ٢٠٢٧/٢٠٢٦ – العملية الخاصة بتوريد الأجهزة اللازمة للبرامج الخاصة بكلية تكنولوجيا الصناعة والطاقة لجامعة برج العرب التكنولوجية";
+function docShell(L,d,inner){
+  return `<div class="ltr-page">
+  <div class="topbar"></div>
+  <div class="lh pad"><div class="id"><b>${esc(d.nameAr)}</b><div class="lat">THINKER FOR SMART SYSTEMS</div><div class="ad">${esc(d.addr)}</div></div><img src="${ENV_LOGO}" alt=""></div>
+  <div class="pad"><div class="meta-row"><span>التاريخ: ${L.date?`<b>${esc(L.date)}</b>`:fillv("")}</span><span>سجل تجاري: <b>${esc(d.cr)}</b></span></div></div>
+  ${inner}
+  <div class="foot pad"><div class="c"><span>${esc(d.phone)}</span><span>${esc(d.email)}</span></div><div class="wm">THI<i>N</i>KER</div></div>
+</div>`;
+}
+const repSig=L=>`<div class="sig"><div class="t">الممثل القانوني للشركة</div><div class="k">الاسم</div><div class="v">${L.sName?esc(L.sName):""}</div><div class="k">الصفة: ${esc(L.sTitle||"")}</div><div class="k">التوقيع</div><div class="line"></div></div>`;
+const stampC=(t="ختم الشركة",k="")=>`<div class="stampc ${k}">${t}</div>`;
+function declPage(L,d,title,body){
+  return docShell(L,d,`<div class="pad">
+    <div class="title">${title}</div>
+    <div class="subj"><b>بشأن:</b> ${TENDER_LINE}</div>
+    <div class="body">${body}<br>وهذا إقرار منا بذلك.</div>
+  </div>
+  <div class="grow"></div>
+  <div class="pad"><div class="sigs two">${repSig(L)}${stampC()}</div></div>`);
+}
+const DOCS={
+  auth:{file:"خطاب-التفويض",render:(L,d)=>docShell(L,d,`<div class="pad">
+    <div class="to">السيد الأستاذ / مدير عام الإدارة العامة للتعاقدات<br><span class="u">جامعة برج العرب التكنولوجية</span></div>
+    <div class="greet">تحية طيبة وبعد،،،</div>
+    <div class="subj"><b>الموضوع:</b> تفويض بتسليم العطاء وحضور جلسة فتح المظاريف الفنية – المناقصة العامة رقم (٥) للعام المالي ٢٠٢٧/٢٠٢٦</div>
+    <div class="body">
+      تتشرف <b>${esc(d.nameAr)}</b> بتفويض السيد / ${fillv(L.dName,"w")} بصفته / ${fillv(L.dTitle)} بالشركة،
+      ويحمل بطاقة رقم قومي / ${fillv(L.dId,"num w")}، في تسليم عطاء الشركة وحضور جلسة فتح المظاريف الفنية الخاصة
+      بالمناقصة العامة رقم (٥) للعام المالي ٢٠٢٧/٢٠٢٦، العملية الخاصة بتوريد الأجهزة اللازمة للبرامج الخاصة بكلية تكنولوجيا الصناعة والطاقة
+      لجامعة برج العرب التكنولوجية، والمقرر انعقادها يوم الأحد الموافق ٦ / ١٢ / ٢٠٢٦ الساعة الثانية عشرة ظهراً،
+      والتوقيع على كشوف الحضور نيابةً عن الشركة.
+    </div>
+    <div class="close">وتفضلوا بقبول فائق الاحترام،،،</div>
+  </div>
+  <div class="grow"></div>
+  <div class="pad"><div class="sigs">
+    <div class="sig"><div class="t">نموذج توقيع المفوض</div><div class="k">الاسم</div><div class="v">${L.dName?esc(L.dName):""}</div><div class="k">التوقيع</div><div class="line"></div></div>
+    ${repSig(L)}${stampC()}
+  </div></div>`)},
+  visit:{file:"إقرار-زيارة-الموقع",render:(L,d)=>docShell(L,d,`<div class="pad">
+    <div class="title">إقرار زيارة الموقع</div>
+    <div class="subj"><b>بشأن:</b> ${TENDER_LINE}</div>
+    <div class="body">
+      نقر نحن <b>${esc(d.nameAr)}</b> بأننا قمنا بزيارة ومعاينة موقع المعامل محل المناقصة بمقر كلية تكنولوجيا الصناعة والطاقة –
+      جامعة برج العرب التكنولوجية، وذلك بتاريخ ${fillv(L.vDate)} بواسطة مندوب الشركة السيد / ${fillv(L.vName,"w")}،
+      وأننا عاينّا الأماكن المخصصة لتركيب الأجهزة على الطبيعة، وعلى علم تام بطبيعة الموقع ومساحاته ومصادر الكهرباء والمياه وأماكن الدخول،
+      وقمنا بإعداد الرسم الهندسي (Layout) لتوزيع الأجهزة بناءً على هذه المعاينة، ولا يحق لنا الاحتجاج مستقبلاً بعدم العلم بأي من ظروف الموقع.
+      <br>وهذا إقرار منا بذلك.
+    </div>
+    <div class="sigs two" style="margin-top:4mm">${repSig(L)}${stampC()}</div>
+  </div>
+  <div class="grow"></div>
+  <div class="pad"><div class="approve">
+    <div class="h">اعتماد الكلية</div>
+    <div>نشهد بأن مندوب الشركة المذكورة قام بزيارة الموقع ومعاينته بتاريخ ${fillv(L.vDate)}.</div>
+    <div class="sigs two" style="margin-top:2mm">
+      <div><div class="k">عميد كلية تكنولوجيا الصناعة والطاقة – الاسم</div><div class="ln"></div><div class="k">التوقيع</div><div class="ln"></div></div>
+      ${stampC("ختم الكلية","k")}
+    </div>
+  </div></div>`)},
+  labor:{file:"إقرار-العمالة-والتأمينات",render:(L,d)=>declPage(L,d,"إقرار الالتزام بالعمالة وقانون التأمينات",
+    `نقر نحن <b>${esc(d.nameAr)}</b> بالالتزام بما يلي في تنفيذ أعمال هذه المناقصة:
+    <ol>
+      <li>الالتزام بأحكام قانون العمل وقانون التأمينات الاجتماعية والمعاشات رقم ١٤٨ لسنة ٢٠١٩ ولوائحهما التنفيذية بالنسبة لجميع العاملين لدينا.</li>
+      <li>التأمين على جميع العمالة التي تشارك في أعمال التوريد والتركيب والتشغيل والتدريب لدى الهيئة القومية للتأمين الاجتماعي.</li>
+      <li>تحمّل الشركة وحدها كامل المسؤولية عن العمالة التابعة لها وأجورها ومستحقاتها وتأميناتها، وعن أي إصابات عمل قد تحدث أثناء التنفيذ.</li>
+      <li>لا تتحمل جامعة برج العرب التكنولوجية أي مسؤولية أو التزامات تجاه العاملين لدى الشركة.</li>
+    </ol>`)},
+  safety:{file:"إقرار-التدريب-والأمن-والسلامة",render:(L,d)=>declPage(L,d,"إقرار الالتزام بالتدريب والأمن والسلامة",
+    `نقر نحن <b>${esc(d.nameAr)}</b> بالالتزام بما يلي:
+    <ol>
+      <li>تدريب المختصين بالجامعة على تشغيل الأجهزة الموردة وصيانتها الدورية بمقر الجامعة بعد التركيب، وفقاً لبرنامج التدريب المقدم مع العرض الفني.</li>
+      <li>تسليم أدلة التشغيل والصيانة والكتالوجات الخاصة بالأجهزة الموردة.</li>
+      <li>الالتزام بقواعد واشتراطات الأمن والسلامة والصحة المهنية أثناء أعمال التوريد والتركيب والتشغيل داخل الجامعة.</li>
+      <li>توفير مهمات الوقاية الشخصية للعاملين لدى الشركة، والحفاظ على نظافة الموقع وسلامة المنشآت أثناء العمل.</li>
+      <li>تحمّل الشركة المسؤولية الكاملة عن أي أضرار تنتج عن مخالفة هذه الاشتراطات.</li>
+    </ol>`)}
+};
+const PLAN=[
+  ["توقيع العقد واستلام أمر التوريد","خلال ١٥ يوم من سداد التأمين النهائي",[1,1],1],
+  ["مراجعة المواصفات واعتماد الموديلات وتأكيد الطلبيات","",[1,2],0],
+  ["التجهيز والشحن والتخليص الجمركي (للمستورد)","",[2,10],0],
+  ["توريد الأجهزة لمقر الكلية","",[10,13],0],
+  ["التركيب والتوصيل حسب الرسم الهندسي (Layout)","",[12,15],0],
+  ["التشغيل التجريبي والاختبارات","",[14,15],0],
+  ["تدريب المختصين بالجامعة","",[15,16],0],
+  ["الفحص والاستلام بمعرفة لجنة الجامعة","نهاية الشهر الرابع",[16,16],1]
+];
+DOCS.plan={file:"البرنامج-الزمني",render:(L,d)=>{
+  const W=16, head=Array.from({length:W},(_,i)=>`<th class="${(i+1)%4===0?"m":""}">${i+1}</th>`).join("");
+  const rows=PLAN.map(([n,note,[a,b],dark],i)=>`<tr><td class="n">${i+1}. ${n}${note?`<div class="d" style="font-weight:600">${note}</div>`:""}</td>${Array.from({length:W},(_,j)=>`<td class="${j+1>=a&&j+1<=b?"on"+(dark?" b":""):""}"></td>`).join("")}</tr>`).join("");
+  return docShell(L,d,`<div class="pad">
+    <div class="title">البرنامج الزمني للتوريد والتركيب والتشغيل</div>
+    <div class="subj"><b>بشأن:</b> ${TENDER_LINE}</div>
+    <table class="gantt"><colgroup><col style="width:38%">${"<col>".repeat(W)}</colgroup>
+      <thead><tr><th>المرحلة</th><th colspan="${W}">الأسبوع من تاريخ أمر التوريد (المدة الكلية ٤ شهور = ١٦ أسبوع)</th></tr><tr><th></th>${head}</tr></thead>
+      <tbody>${rows}</tbody></table>
+    <ul class="notes">
+      <li>مدة التوريد والتركيب والتشغيل والتدريب لا تتجاوز <b>أربعة أشهر</b> من تاريخ أمر التوريد، طبقاً لكراسة الشروط.</li>
+      <li>بعد الاستلام: <b>ضمان سنة</b> على الأقل، مع زيارة صيانة دورية <b>كل ٣ شهور</b> (٤ زيارات خلال سنة الضمان).</li>
+      <li>الاستجابة لأي بلاغ عطل خلال <b>٧٢ ساعة</b> من تاريخ الإبلاغ طوال فترة الضمان.</li>
+      <li>المراحل المتداخلة بتتنفذ بالتوازي حسب وصول الأجهزة لكل معمل.</li>
+    </ul>
+  </div>
+  <div class="grow"></div>
+  <div class="pad"><div class="sigs two">${repSig(L)}${stampC()}</div></div>`);
+}};
+const docHtml=k=>DOCS[k].render(ltr,envData);
+function renderLetter(){
+  const box=document.getElementById("ltrPrev");
+  box.innerHTML=`<div class="envx-scale">${docHtml(ltrDoc)}</div>`;
+  const k=box.clientWidth/(210*MM); box.firstElementChild.style.transform=`scale(${k})`; box.style.height=(297*MM*k)+"px";
+  document.querySelectorAll("#ltrDocs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.d===ltrDoc?"true":"false"));
+}
+addEventListener("resize",()=>{if(!document.getElementById("v-letter").hidden) renderLetter();});
+document.getElementById("ltrDocs").addEventListener("click",e=>{const b=e.target.closest("button");if(b){ltrDoc=b.dataset.d;renderLetter();}});
+document.querySelectorAll("#ltrForm input").forEach(inp=>{inp.value=ltr[inp.dataset.l]||"";
+  inp.addEventListener("input",()=>{ltr[inp.dataset.l]=inp.value; try{localStorage.setItem(LTR_KEY,JSON.stringify(ltr))}catch(e){} renderLetter();});});
+document.getElementById("ltrClear").addEventListener("click",()=>{ltr={...LTR_DEFAULTS}; try{localStorage.removeItem(LTR_KEY)}catch(e){}
+  document.querySelectorAll("#ltrForm input").forEach(inp=>inp.value=ltr[inp.dataset.l]); renderLetter();});
+async function pagesToPdf(pages,w,h){
+  const host=document.createElement("div"); host.className="envx-host"; document.body.appendChild(host);
+  try{
+    await document.fonts.ready;
+    const {jsPDF}=window.jspdf; const doc=new jsPDF({unit:"mm",format:[w,h],orientation:"portrait",compress:true});
+    for(let i=0;i<pages.length;i++){
+      host.innerHTML=pages[i];
+      const img=await htmlToImage.toJpeg(host.firstElementChild,{quality:.93,pixelRatio:3,backgroundColor:"#ffffff",fontEmbedCSS:FONT_CSS,width:Math.round(w*MM),height:Math.round(h*MM)});
+      if(i>0) doc.addPage([w,h],"portrait");
+      doc.addImage(img,"JPEG",0,0,w,h);
+    }
+    return doc.output("blob");
+  } finally { host.remove(); }
+}
+async function savePdf(pages,name,msg,btn){
+  if(!window.htmlToImage||!window.jspdf){msg.textContent="مكتبات التطليع ما اتحملتش. اعمل refresh وجرب تاني.";return;}
+  btn.disabled=true; msg.textContent="بيجهّز الـ PDF…";
+  try{
+    const blob=await pagesToPdf(pages,210,297);
+    if(dlApi){ await dlApi.save({filename:name,data:blob}); msg.textContent="اتنزّل: "+name; }
+    else if(window.claude){ msg.textContent="التنزيل مش متاح هنا. افتح الصفحة في claude.ai من المتصفح."; }
+    else { const a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download=name; a.click(); setTimeout(()=>URL.revokeObjectURL(a.href),4000); msg.textContent="اتنزّل: "+name; }
+  }catch(e){
+    const c=e&&e.code; msg.textContent=c==="declined"?"اتلغى التنزيل.":c==="rate_limited"?"استنى ثانية وجرب تاني.":"التنزيل ما نجحش. جرب تاني.";
+  }finally{btn.disabled=false;}
+}
+document.getElementById("ltrPdf").addEventListener("click",()=>savePdf([docHtml(ltrDoc)],DOCS[ltrDoc].file+".pdf",document.getElementById("ltrMsg"),document.getElementById("ltrPdf")));
+document.getElementById("docsPdf").addEventListener("click",()=>{
+  const ks=[...document.querySelectorAll("#docsAll input:checked")].map(i=>i.dataset.doc), msg=document.getElementById("docsMsg");
+  if(!ks.length){msg.textContent="اختار خطاب واحد على الأقل.";return;}
+  savePdf(ks.map(docHtml),"الخطابات-والإقرارات-مناقصة-5.pdf",msg,document.getElementById("docsPdf"));
+});
 
 update(); route();
 </script>
