@@ -255,10 +255,11 @@ code{font-family:ui-monospace,monospace;background:var(--line);padding:0 6px;bor
 .ltr-page .greet{margin-top:2.5mm;font-weight:700}
 .ltr-page .subj{margin-top:4mm;background:var(--tint);border-right:2mm solid var(--red);padding:3mm 5mm;font-size:3.8mm;line-height:1.7}
 .ltr-page .subj b{color:var(--red)}
-.ltr-page .body{margin-top:5mm;text-align:justify;font-size:3.95mm;line-height:2}
+.ltr-page .body{margin-top:5mm;text-align:right;font-size:3.95mm;line-height:2}
 .ltr-page .body ol{margin:2mm 0 0;padding-inline-start:6mm}
 .ltr-page .body li{margin-bottom:1mm}
-.ltr-page .fill{display:inline-block;min-width:45mm;border-bottom:.4mm dotted #777;font-weight:800;text-align:center;line-height:1.45;padding:0 2mm}
+.ltr-page .nb{white-space:nowrap}
+.ltr-page .fill{display:inline-block;min-width:45mm;white-space:nowrap;border-bottom:.4mm dotted #777;font-weight:800;text-align:center;line-height:1.45;padding:0 2mm}
 .ltr-page .fill.w{min-width:70mm}
 .ltr-page .fill.num{font-family:"Montserrat","Cairo",sans-serif;direction:ltr}
 .ltr-page .close{margin-top:4mm;font-weight:700}
@@ -418,7 +419,7 @@ code{font-family:ui-monospace,monospace;background:var(--line);padding:0 6px;bor
 <li><label><input type="checkbox" data-k="n_open1"><span class="t"><b>اعتماد إقرار زيارة الموقع من الكلية</b> <span class="pill gov">الجامعة</span><small>إمضاء العميد وختم الكلية على جزء «اعتماد الكلية».</small></span></label></li>
 <li><label><input type="checkbox" data-k="n_open2"><span class="t"><b>رقم البطاقة الضريبية الصح</b><small>بيان سابقة الأعمال فيه 779-957-644، والظروف فيها 56162161561. راجع البطاقة نفسها ووحّد الرقم في كل الورق.</small></span></label></li>
 <li><label><input type="checkbox" data-k="n_open3"><span class="t"><b>السجل التجاري الجديد</b><small>ابعتهولي عشان أحدّث البيانات في كل الورق، وتطبع منه صورة للمظروف وصورة للمندوب.</small></span></label></li>
-<li><label><input type="checkbox" data-k="n_open4"><span class="t"><b>الرقم القومي للأستاذ خالد خميس (مسؤول التعاقدات والمناقصات)</b><small>من بطاقته، واكتبه في خطاب التفويض. اسمه ووظيفته متكتبين فيه خلاص.</small></span></label></li>
+<li><label><input type="checkbox" data-k="n_open4"><span class="t"><b>الرقم القومي للأستاذ خالد خميس (مسؤول التعاقدات)</b><small>من بطاقته، واكتبه في خطاب التفويض. اسمه ووظيفته متكتبين فيه خلاص.</small></span></label></li>
 <li><label><input type="checkbox" data-k="n_open5"><span class="t"><b>ملحق المواصفات الفنية لكل بند</b><small>من غيره مفيش عرض فني. اتأكد إنه معاك.</small></span></label></li>
 <li><label><input type="checkbox" data-k="n_open6"><span class="t"><b>الكتالوجات لكل جهاز</b><small>نفس الموديل اللي في العرض بالظبط، من موقع الشركة المصنعة، مترقمة بأرقام البنود.</small></span></label></li>
 <li><label><input type="checkbox" data-k="n_open7"><span class="t"><b>عروض الأسعار لكل جهاز</b><small>عشان جدول الأسعار في العرض المالي.</small></span></label></li>
@@ -660,7 +661,7 @@ code{font-family:ui-monospace,monospace;background:var(--line);padding:0 6px;bor
       <label for="l-sTitle">صفته<input id="l-sTitle" data-l="sTitle"></label>
       <label for="l-date">تاريخ الخطابات<input id="l-date" data-l="date"></label>
       <label for="l-dName">اسم المندوب (للتفويض)<input id="l-dName" data-l="dName"></label>
-      <label for="l-dId">رقمه القومي (اختياري – لو فاضي مش هيظهر)<input id="l-dId" data-l="dId" dir="ltr" inputmode="numeric" maxlength="14"></label>
+      <label for="l-dId">رقمه القومي (لو فاضي بيطلع سطر تكتبه بإيدك)<input id="l-dId" data-l="dId" dir="ltr" inputmode="numeric" maxlength="14"></label>
       <label for="l-dTitle">وظيفته في الشركة<input id="l-dTitle" data-l="dTitle"></label>
       <label for="l-vDate">تاريخ زيارة الموقع<input id="l-vDate" data-l="vDate"></label>
       <label for="l-vName">اسم اللي زار الموقع<input id="l-vName" data-l="vName"></label>
@@ -968,7 +969,7 @@ document.getElementById("envPdf").addEventListener("click",async()=>{
 renderEnv();
 
 /* ===== الخطابات والإقرارات ===== */
-const LTR_KEY="thinker-letter-v4", LTR_DEFAULTS={sName:"",sTitle:"المدير",date:"",dName:"خالد خميس علي عبدالعاطي رحيم",dId:"",dTitle:"مسؤول التعاقدات والمناقصات",vDate:"",vName:"خالد خميس علي عبدالعاطي رحيم"};
+const LTR_KEY="thinker-letter-v5", LTR_DEFAULTS={sName:"",sTitle:"المدير",date:"",dName:"خالد خميس",dId:"",dTitle:"مسؤول التعاقدات",vDate:"",vName:"خالد خميس"};
 let ltr={...LTR_DEFAULTS}; try{Object.assign(ltr,JSON.parse(localStorage.getItem(LTR_KEY)||"{}"))}catch(e){}
 let ltrDoc="auth";
 const fillv=(v,cls="")=>`<span class="fill ${cls}">${v?esc(v):"&nbsp;"}</span>`;
@@ -999,10 +1000,11 @@ const DOCS={
     <div class="greet">تحية طيبة وبعد،،،</div>
     <div class="subj"><b>الموضوع:</b> تفويض بتسليم العطاء وحضور جلسة فتح المظاريف الفنية – المناقصة العامة رقم (٥) للعام المالي ٢٠٢٧/٢٠٢٦</div>
     <div class="body">
-      تتشرف <b>${esc(d.nameAr)}</b> بتفويض السيد / ${fillv(L.dName,"w")} بصفته / ${fillv(L.dTitle)} بالشركة،
-      ${L.dId?`ويحمل بطاقة رقم قومي / ${fillv(L.dId,"num w")}، `:""}في تسليم عطاء الشركة وحضور جلسة فتح المظاريف الفنية الخاصة
+      تتشرف <b>${esc(d.nameAr)}</b> بتفويض <span class="nb">السيد / ${fillv(L.dName,"w")}</span>
+      <span class="nb">بصفته / ${fillv(L.dTitle)}</span> بالشركة،
+      <span class="nb">ويحمل بطاقة رقم قومي / ${fillv(L.dId,"num w")}</span>، في تسليم عطاء الشركة وحضور جلسة فتح المظاريف الفنية الخاصة
       بالمناقصة العامة رقم (٥) للعام المالي ٢٠٢٧/٢٠٢٦، العملية الخاصة بتوريد الأجهزة اللازمة للبرامج الخاصة بكلية تكنولوجيا الصناعة والطاقة
-      لجامعة برج العرب التكنولوجية، والمقرر انعقادها يوم الأحد الموافق ٦ / ١٢ / ٢٠٢٦ الساعة الثانية عشرة ظهراً،
+      لجامعة برج العرب التكنولوجية، والمقرر انعقادها <span class="nb">يوم الأحد الموافق ٦ / ١٢ / ٢٠٢٦</span> <span class="nb">الساعة ١٢ ظهراً</span>،
       والتوقيع على كشوف الحضور نيابةً عن الشركة.
     </div>
     <div class="close">وتفضلوا بقبول فائق الاحترام،،،</div>
@@ -1017,7 +1019,7 @@ const DOCS={
     <div class="subj"><b>بشأن:</b> ${TENDER_LINE}</div>
     <div class="body">
       نقر نحن <b>${esc(d.nameAr)}</b> بأننا قمنا بزيارة ومعاينة موقع المعامل محل المناقصة بمقر كلية تكنولوجيا الصناعة والطاقة –
-      جامعة برج العرب التكنولوجية، وذلك بتاريخ ${fillv(L.vDate)} بواسطة مندوب الشركة السيد / ${fillv(L.vName,"w")}،
+      جامعة برج العرب التكنولوجية، وذلك <span class="nb">بتاريخ ${fillv(L.vDate)}</span> بواسطة مندوب الشركة <span class="nb">السيد / ${fillv(L.vName,"w")}</span>،
       وأننا عاينّا الأماكن المخصصة لتركيب الأجهزة على الطبيعة، وعلى علم تام بطبيعة الموقع ومساحاته ومصادر الكهرباء والمياه وأماكن الدخول،
       وقمنا بإعداد الرسم الهندسي (Layout) لتوزيع الأجهزة بناءً على هذه المعاينة، ولا يحق لنا الاحتجاج مستقبلاً بعدم العلم بأي من ظروف الموقع.
       <br>وهذا إقرار منا بذلك.
@@ -1027,7 +1029,7 @@ const DOCS={
   <div class="grow"></div>
   <div class="pad"><div class="approve">
     <div class="h">اعتماد الكلية</div>
-    <div>نشهد بأن مندوب الشركة المذكورة قام بزيارة الموقع ومعاينته بتاريخ ${fillv(L.vDate)}.</div>
+    <div>نشهد بأن مندوب الشركة المذكورة قام بزيارة الموقع ومعاينته <span class="nb">بتاريخ ${fillv(L.vDate)}</span>.</div>
     <div class="sigs two" style="margin-top:2mm">
       <div><div class="k">عميد كلية تكنولوجيا الصناعة والطاقة – الاسم</div><div class="ln"></div><div class="k">التوقيع</div><div class="ln"></div></div>
       ${stampC("ختم الكلية","k")}
