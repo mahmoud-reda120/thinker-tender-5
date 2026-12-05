@@ -857,7 +857,7 @@ const ENV_KINDS={
   outer:{file:"المظروف-الخارجي",ar:"المظروف الخارجي",en:"TENDER SUBMISSION<small>OUTER ENVELOPE</small>",color:"black",contains:["المظروف الفني – مغلق ومختوم","المظروف المالي – مغلق ومختوم"],warn:"يحتوي على مظروفين مغلقين: فني + مالي"},
   company:{file:"ظرف-ثينكر-العام"}};
 const ENV_KEY="thinker-envelope-data-v1";
-let envData={...ENV_DEFAULTS}; try{Object.assign(envData,JSON.parse(localStorage.getItem(ENV_KEY)||"{}"))}catch(e){}
+let envData={...ENV_DEFAULTS}; try{const sv=JSON.parse(localStorage.getItem(ENV_KEY)||"{}"); for(const k in sv){ if(sv[k]) envData[k]=sv[k]; }}catch(e){}
 const envSel={k:"tech",z:"C4"};
 const esc=t=>String(t??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const MM=96/25.4;
@@ -970,7 +970,7 @@ renderEnv();
 
 /* ===== الخطابات والإقرارات ===== */
 const LTR_KEY="thinker-letter-v6", LTR_DEFAULTS={sName:"عبدالمجيد إبراهيم خليل إبراهيم",sTitle:"المدير",date:"",dName:"خالد خميس",dId:"",dTitle:"مسؤول التعاقدات",vDate:"",vName:"خالد خميس"};
-let ltr={...LTR_DEFAULTS}; try{Object.assign(ltr,JSON.parse(localStorage.getItem(LTR_KEY)||"{}"))}catch(e){}
+let ltr={...LTR_DEFAULTS}; try{const sv=JSON.parse(localStorage.getItem(LTR_KEY)||"{}"); for(const k in sv){ if(sv[k]) ltr[k]=sv[k]; }}catch(e){}
 let ltrDoc="auth";
 const fillv=(v,cls="")=>`<span class="fill ${cls}">${v?esc(v):"&nbsp;"}</span>`;
 const TENDER_LINE="المناقصة العامة رقم (٥) للعام المالي ٢٠٢٧/٢٠٢٦ – العملية الخاصة بتوريد الأجهزة اللازمة للبرامج الخاصة بكلية تكنولوجيا الصناعة والطاقة لجامعة برج العرب التكنولوجية";
