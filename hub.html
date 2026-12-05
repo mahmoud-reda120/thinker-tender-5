@@ -418,7 +418,7 @@ code{font-family:ui-monospace,monospace;background:var(--line);padding:0 6px;bor
 <li><label><input type="checkbox" data-k="n_open0"><span class="t"><b>شهادة سداد التأمينات الاجتماعية</b> <span class="pill gov">جهة حكومية</span><small>لو ما اتجابتش الخميس، اتصرف فيها بأي طريقة قبل الأحد، أو جهّز الموقف التأميني للمنشأة.</small></span></label></li>
 <li><label><input type="checkbox" data-k="n_open1"><span class="t"><b>اعتماد إقرار زيارة الموقع من الكلية</b> <span class="pill gov">الجامعة</span><small>إمضاء العميد وختم الكلية على جزء «اعتماد الكلية».</small></span></label></li>
 <li><label><input type="checkbox" data-k="n_open2"><span class="t"><b>رقم البطاقة الضريبية الصح</b><small>بيان سابقة الأعمال فيه 779-957-644، والظروف فيها 56162161561. راجع البطاقة نفسها ووحّد الرقم في كل الورق.</small></span></label></li>
-<li><label><input type="checkbox" data-k="n_open3"><span class="t"><b>السجل التجاري الجديد</b><small>ابعتهولي عشان أحدّث البيانات في كل الورق، وتطبع منه صورة للمظروف وصورة للمندوب.</small></span></label></li>
+<li><label><input type="checkbox" data-k="n_open3"><span class="t"><b>صور من السجل التجاري الجديد</b><small>وصل، واسم المدير الجديد اتحط في كل الخطابات. اطبع صورة للمظروف الفني وصورة للمندوب.</small></span></label></li>
 <li><label><input type="checkbox" data-k="n_open4"><span class="t"><b>الرقم القومي للأستاذ خالد خميس (مسؤول التعاقدات)</b><small>من بطاقته، واكتبه في خطاب التفويض. اسمه ووظيفته متكتبين فيه خلاص.</small></span></label></li>
 <li><label><input type="checkbox" data-k="n_open5"><span class="t"><b>ملحق المواصفات الفنية لكل بند</b><small>من غيره مفيش عرض فني. اتأكد إنه معاك.</small></span></label></li>
 <li><label><input type="checkbox" data-k="n_open6"><span class="t"><b>الكتالوجات لكل جهاز</b><small>نفس الموديل اللي في العرض بالظبط، من موقع الشركة المصنعة، مترقمة بأرقام البنود.</small></span></label></li>
@@ -969,7 +969,7 @@ document.getElementById("envPdf").addEventListener("click",async()=>{
 renderEnv();
 
 /* ===== الخطابات والإقرارات ===== */
-const LTR_KEY="thinker-letter-v5", LTR_DEFAULTS={sName:"",sTitle:"المدير",date:"",dName:"خالد خميس",dId:"",dTitle:"مسؤول التعاقدات",vDate:"",vName:"خالد خميس"};
+const LTR_KEY="thinker-letter-v6", LTR_DEFAULTS={sName:"عبدالمجيد إبراهيم خليل إبراهيم",sTitle:"المدير",date:"",dName:"خالد خميس",dId:"",dTitle:"مسؤول التعاقدات",vDate:"",vName:"خالد خميس"};
 let ltr={...LTR_DEFAULTS}; try{Object.assign(ltr,JSON.parse(localStorage.getItem(LTR_KEY)||"{}"))}catch(e){}
 let ltrDoc="auth";
 const fillv=(v,cls="")=>`<span class="fill ${cls}">${v?esc(v):"&nbsp;"}</span>`;
